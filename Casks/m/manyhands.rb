@@ -1,6 +1,6 @@
 cask "manyhands" do
-  version "0.2.2"
-  sha256 "5e193bad50151c81afc2f3d090a4d5d90fb2efb9e3d037c5f3542ada78dfd60f"
+  version "0.3.0"
+  sha256 "f5cdc08363f5bbb95588102f5f6a87901e78e7ae8f6450412f2787291619444b"
 
   url "https://github.com/vhodges/manyhands/releases/download/v#{version}/manyhands-v#{version}-aarch64-apple-darwin.zip"
   name "Manyhands"
